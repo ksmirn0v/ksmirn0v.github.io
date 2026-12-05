@@ -54,11 +54,6 @@
     box-shadow: 0 0 5px #cd8d53;
 }
 
-.months-and-years {
-    display: grid;
-    grid-template-columns: repeat(6, 40px) auto;
-}
-
 .job-title {
     position: relative;
 
@@ -118,4 +113,13 @@
     margin: 15px 0 10px 20px;
     font-size: 0.8em;
     font-style: italic;
+}
+
+.date-row {
+    display: flex;
+    gap: 1.5em;
+}
+
+.date-row > .date-range {
+    flex-shrink: 0;
 }

@@ -1,0 +1,31 @@
+/*
+ * Date range, e.g. "Oct 2012 – Jul 2018" or "Jul 2024 – present".
+ * Months, years and the dash have fixed widths, so ranges stacked
+ * on top of each other line up in columns.
+ */
+
+.date-range {
+    display: flex;
+    white-space: nowrap;
+}
+
+.date-range time {
+    display: flex;
+}
+
+.date-range__month {
+    width: 3.5ch;
+}
+
+.date-range__year {
+    width: 4ch;
+}
+
+.date-range__dash {
+    width: 2.5ch;
+    text-align: center;
+}
+
+.date-range__present {
+    width: 7.5ch;
+}
