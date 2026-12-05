@@ -54,36 +54,45 @@
     box-shadow: 0 0 5px #cd8d53;
 }
 
-.job-title {
-    position: relative;
-
-    --tooltip-content: "expand";
-    --tooltip-opacity: 1;
-    --tooltip-visibility: hidden;
+.job > summary {
+    list-style: none;
+    cursor: pointer;
 }
 
-.job-title:hover {
-    cursor: pointer;
+.job > summary::-webkit-details-marker {
+    display: none;
+}
+
+.job-title {
+    position: relative;
+}
+
+.job > summary:hover .job-title {
     font-weight: bold;
 }
 
 .job-title::before {
     position: absolute;
-    content: var(--tooltip-content);
+    content: "expand";
     left: -10px;
     bottom: 5px;
-    opacity: var(--tooltip-opacity);
-    transition: opacity 0.2s ease;
     background-color: rgba(253, 250, 242, 90%);
     padding: 1px 5px;
     border: 1px solid #cd8d53;
     border-radius: 5px;
     font-weight: normal;
-    visibility: var(--tooltip-visibility);
+    visibility: hidden;
+}
+
+.job[open] .job-title::before {
+    content: "hide";
+}
+
+.job > summary:hover .job-title::before {
+    visibility: visible;
 }
 
 .job-description {
-    display: block;
     border-left: 2px solid #cd8d53;
     border-bottom: 2px solid #cd8d53;
     border-right: 2px solid #cd8d53;
