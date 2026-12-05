@@ -1,23 +1,29 @@
-.about-university, .about-work {
+.resume-entry {
     margin-bottom: 30px;
 }
 
-.about-university > div, .about-work > div {
+.resume-entry > header {
     display: flex;
     gap: 20px;
     align-items: center;
+    margin: 10px 0;
 }
 
-.about-university img, .about-work img {
+.resume-entry h2,
+.resume-entry h3 {
+    margin: 0;
+}
+
+.resume-entry img {
     height: 75px;
 }
 
-.about-university a, .about-work a {
+.resume-entry a {
     color: black;
     text-decoration: none;
 }
 
-.about-university a::after, .about-work a::after {
+.resume-entry a::after {
     content: "";
     display: inline-block;
 
@@ -33,8 +39,15 @@
     filter: invert(1);
 }
 
+.resume-entry--company img {
+    border-radius: 50%;
+    box-shadow: 0 0 5px #cd8d53;
+}
+
 .title-list {
     list-style-type: none;
+    margin: 0;
+    padding: 0;
 }
 
 .title-list > li {
@@ -43,15 +56,6 @@
 
 .title-list > li:not(:last-child) {
     margin-bottom: 2px;
-}
-
-.title-list > li > span {
-    display: inline-block;
-}
-
-.about-work img {
-    border-radius: 50%;
-    box-shadow: 0 0 5px #cd8d53;
 }
 
 .job > summary {
